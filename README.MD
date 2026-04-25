@@ -1,13 +1,12 @@
 # Prática Docker - API Flask
 
-Este repositório contém uma aplicação simples em Python (Flask) utilizada para exercitar os conceitos fundamentais de Docker, como criação de Dockerfile, build de imagens e gerenciamento de containers.
+Este repositório contém uma aplicação simples em Python (Flask) desenvolvida para praticar os conceitos de Docker.
 
-## 🚀 Como rodar o projeto
+## 🚀 Como rodar
+1. Build da imagem: `docker build -t minha-api .`
+2. Rodar o container: `docker run -d -p 5000:5000 minha-api`
+3. Acesse: `http://localhost:5000`
 
-### Pré-requisitos
-* Ter o [Docker](https://www.docker.com/) instalado em sua máquina.
-
-### 1. Build da Imagem
-No terminal, dentro da pasta do projeto, execute o comando para construir a imagem:
-```bash
-docker build -t minha-api .
+## 🛠️ Comandos de Gestão
+* Listar ativos: `docker ps`
+* Parar: `docker stop <29b48f5ec2f1>`
